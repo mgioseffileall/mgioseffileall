@@ -19,4 +19,4 @@ Python · Flask · SQLAlchemy · Pygame · discord.py · TypeScript · Supabase 
 - Certificado de Excelência e **1º lugar da turma** no curso Python LVL1 da Kodland (2025–2026)
 
 ## 📫 Onde me encontrar
-- 🌐 [riowebstudio.com.br](https://riowebstudio.com.br)
+- 🌐 [riowebstudio.com.br](https://riowebstudio.com.br) 
